@@ -1,5 +1,14 @@
-data/*.pt
-data/*.pkl
+# Bỏ qua các file dữ liệu nặng (Giám khảo có thể tự sinh ra khi chạy code)
 data/*.h5
+data/*.pt
+
+# Bỏ qua rác của Python và macOS
 __pycache__/
+*.pyc
 .DS_Store
+
+# Bỏ qua log theo dõi của Wandb
+wandb/
+
+# Tùy chọn bỏ qua cache của Streamlit
+.streamlit/

@@ -19,7 +19,7 @@ def main(args):
     print(f"[SYSTEM] Khởi động Stage 3 (GCN Training) trên thiết bị: {device}")
 
     # 1. Chuẩn bị Dữ liệu
-    cache = torch.load(args.cache_path, map_location='cpu')
+    cache = torch.load(args.cache_path, map_location='cpu', weights_only=False)
     X = cache['node_features'].float().to(device)
     Y = cache['node_targets'].float().to(device)
     edge_index = cache['edge_index'].to(device)
